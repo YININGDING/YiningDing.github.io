@@ -1,0 +1,199 @@
+\documentclass[11pt]{scrartcl}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=0.85in]{geometry}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage[unicode=true]{hyperref}
+
+\definecolor{cvblue}{RGB}{20,76,130}
+\definecolor{cvgray}{RGB}{85,85,85}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=cvblue,
+  urlcolor=cvblue,
+  citecolor=cvblue,
+  pdfauthor={Yining Ding},
+  pdftitle={Yining Ding Academic CV}
+}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.35em}
+\setlength{\emergencystretch}{2em}
+\setlist[itemize]{leftmargin=1.35em,itemsep=0.15em,topsep=0.2em}
+\setkomafont{section}{\large\bfseries\color{cvblue}}
+\RedeclareSectionCommand[
+  beforeskip=1.2em,
+  afterskip=0.45em
+]{section}
+
+\newcommand{\daterow}[2]{%
+  \noindent
+  \begin{minipage}[t]{0.17\linewidth}
+    \raggedright\textcolor{cvgray}{#1}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.79\linewidth}
+    \raggedright #2
+  \end{minipage}\par\vspace{0.35em}
+}
+
+\newcommand{\publication}[4]{%
+  \item #1\\
+  \emph{#2}. #3 #4
+}
+
+\begin{document}
+\raggedright
+
+{\LARGE\bfseries Yining Ding}
+
+\vspace{0.25em}
+University of Sydney \hfill
+\href{mailto:Y.Ding@maths.usyd.edu.au}{Y.Ding@maths.usyd.edu.au}
+
+\vspace{0.8em}
+\textbf{Research Interests:}
+Financial Mathematics, Interest Rate Derivatives, Cross-Currency Products,
+Collateral Modelling, Mean-Field BSDEs, Stochastic Analysis,
+Quantitative Finance
+
+\section*{Education}
+
+\daterow{2023--2026}{%
+  \textbf{PhD student, Financial Mathematics}, University of Sydney.\\
+  PhD Candidate, expected completion end of 2026. \\
+  Lead supervisor: Prof. Marek Rutkowski; co-supervisor: Dr. Zhou Zhou.
+}
+
+\daterow{2022--2023}{%
+  \textbf{B.Sc. (Honours), Financial Mathematics}, University of Sydney.\\
+  Thesis: \emph{Pricing and Hedging of Cross-Currency Interest Rate Derivatives}.\\
+  Supervisor: Prof. Marek Rutkowski.\\
+  Weighted Average Mark: 95; Honours Class I and the University Medal; Norbert Quirk Prize No IV Best Essay.
+}
+
+\daterow{2018--2022}{%
+  \textbf{B.Sc., Applied Mathematics}, University of Melbourne.\\
+  Weighted Average Mark: 92; First Class Honours and Dean's Honours List.
+}
+
+\section*{Publications}
+
+\textbf{Published}
+\begin{enumerate}[label={[\arabic*]},leftmargin=1.85em,itemsep=0.55em,topsep=0.35em]
+  \publication
+  {Matthew Bickersteth, Yining Ding, and Marek Rutkowski.}
+  {Pricing and Hedging of SOFR Derivatives}
+  {\textbf{Mathematical Finance}, 36(1):180--202, 2026.}
+  {Wiley Online Library.}
+
+  \publication
+  {Yining Ding, Ruyi Liu, and Marek Rutkowski.}
+  {Cross-Currency Basis Swaps Referencing Backward-Looking Rates}
+  {\textbf{SIAM Journal on Financial Mathematics}, 17(2):491--544, 2026.}
+  {SIAM.}
+
+  \publication
+  {Yining Ding, Ruyi Liu, and Marek Rutkowski.}
+  {Choice of Collateral Currency in Differential Swaps}
+  {\textbf{Quantitative Finance}, Special Issue on Quantitative Methods in Finance 2025, to appear.}
+  {arXiv:2603.07863 [q-fin.MF].}
+\end{enumerate}
+
+\textbf{Submitted}
+\begin{enumerate}[label={[\arabic*]},leftmargin=1.85em,itemsep=0.55em,topsep=0.35em,resume]
+  \publication
+  {Yining Ding, Kihun Nam, and Jiaqiang Wen.}
+  {Quadratic Mean-Field BSDEs and Exponential Utility Maximization}
+  {arXiv:2511.17214 [math.OC].}
+  {}
+\end{enumerate}
+\section*{Research Positions and Academic Appointments}
+
+\daterow{2026--Present}{%
+  \textbf{Visiting Scientist/APR Intern}, NSW Department of Climate Change, Energy, the Environment and Water.\\
+  Conducting quantitative research on climate and economic data using statistical and computational methods in collaboration with a government agency.
+}
+
+\daterow{2023--2025}{%
+  \textbf{Visiting Researcher}, Southern University of Science and Technology (SUSTech), China.\\
+  Collaborated with Prof. Jiaqiang Wen on BSDEs and stochastic analysis. The visits supported the submitted paper \emph{Quadratic Mean-Field BSDEs and Exponential Utility Maximization}.
+}
+
+\daterow{2023}{%
+  \textbf{Research Assistant}, Monash University.\\
+  Worked with Dr. Kihun Nam on quadratic mean-field BSDEs and related stochastic analysis problems; prepared literature summaries and research notes on related topics.
+}
+\section*{Selected Talks and Presentations}
+\daterow{Jul 6--10, 2026}{%
+  15th AIMS Conference on Dynamical Systems, Differential Equations and Applications, Athens, Greece.\\
+  \emph{Collateral Currency Choice in Multi-Curve Frameworks for Cross-Currency Derivatives}.
+}
+\daterow{2 July, 2026}{%
+  XIII Bachelier World Congress of the Bachelier Finance Society, University of Bologna.\\
+  \emph{Pricing and Hedging of SOFR Derivatives}.
+}
+\daterow{Jun 10--12, 2026}{%
+  Quantitative Finance Conference 2026, National University of Singapore, Singapore.\\
+  \emph{Collateral Currency Choice in Multi-Curve Frameworks for Cross-Currency Derivatives}.
+}
+\daterow{May 19, 2026}{%
+  Stochastic and Finance USYD--UNSW Seminar, University of Sydney.\\
+  \emph{Collateral Currency Choice in Multi-Curve Frameworks for Cross-Currency Derivatives}.
+}
+
+\daterow{Dec 18, 2025}{%
+  Quantitative Methods in Finance 2025, University of Technology Sydney.\\
+  \emph{Collateral Currency Choice in Multi-Curve Frameworks for Cross-Currency Derivatives}.
+}
+
+\daterow{Jun 27, 2025}{%
+  The 10th International Symposium on Backward Stochastic Differential Equations, SDU, Qingdao, P.R. China.\\
+  \emph{Quadratic Mean-Field BSDEs with Application in Utility Maximization}.
+}
+
+\daterow{Dec 16, 2024}{%
+  Quantitative Methods in Finance 2024, University of Technology Sydney.\\
+  \emph{Multi-Curve Approach Backward-Looking Term Rates Derivatives}.
+}
+
+\daterow{Dec 13, 2024}{%
+  ESILV/UTS Workshop 2024, University of Technology Sydney.\\
+  \emph{Pricing and Hedging of SOFR Derivatives}.
+}
+
+\daterow{Dec 6, 2023}{%
+  AustMS 2023, University of Queensland.\\
+  \emph{Cross-Currency Basis Swaps and Swaptions Referencing Backward-Looking Rates}.
+}
+
+\daterow{Nov 16, 2023}{%
+  Spring Camp in Financial Mathematics, Jervis Bay.\\
+  \emph{Cross-Currency Basis Swaps and Swaptions Referencing Backward-Looking Rates}.
+}
+
+\section*{Selected Honours and Awards}
+
+\daterow{2026}{Bachelier Finance Society Travel Award}
+\daterow{2026}{The University's Postgraduate Research Support Scheme (PRSS)}
+\daterow{2026}{APR Intern Program Scholarship}
+\daterow{2025}{K.E. Bullen International Conference Scholarship combined with The University's Postgraduate Research Support Scheme (PRSS)}
+\daterow{2024}{Yim Family Foundation PhD Top Up Scholarship}
+\daterow{2024}{Philipp Hofflin International Research Travel Scholarship}
+\daterow{2024}{The University's Postgraduate Research Support Scheme (PRSS)}
+\daterow{2023}{Research Training Program (RTP) scholarship}
+\daterow{2023}{Dean's List of Excellence in Academic Performance}
+\daterow{2023}{Barker Prize for Mathematics Honours, awarded for proficiency in Honours}
+\daterow{2023}{Norbert Quirk Prize No IV Best Essay, awarded for the best Honours thesis}
+\daterow{2023}{AMSI Winter School Travel Grant}
+\daterow{2022}{The University Medal of the University of Sydney, Top 1 Honours student}
+\daterow{2022}{Australian Mathematical Sciences Institute (AMSI) Summer School Travel Grant}
+\daterow{2021}{Vacation Research Scholarship, University of Melbourne}
+\daterow{2019}{Dean's Honours List, Bachelor of Science, First Year, Second Year, and Third Year; top 3\% of the cohort}
+
+\end{document}
